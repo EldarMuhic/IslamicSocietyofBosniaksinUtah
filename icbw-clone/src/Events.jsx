@@ -1,3 +1,0 @@
-export default function Home() {
-  return <h1 className="text-4xl p-8">Welcome to Events</h1>;
-}
